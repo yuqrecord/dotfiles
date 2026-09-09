@@ -63,6 +63,8 @@ require("lazy").setup({
     { import = "plugins.hydra" },
     -- Tag
     { import = "plugins.tag.aerial" },
+    -- Terminal
+    { import = "plugins.terminal.toggleterm" },
   },
   -- Configure any other settings here. See the documentation for more details.
   -- colorscheme that will be used when installing plugins.
