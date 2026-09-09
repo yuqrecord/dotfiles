@@ -50,6 +50,7 @@ require("lazy").setup({
     { import = "plugins.git.vim-fugitive" },
     -- Formatter
     { import = "plugins.formatter.vim-better-whitespace" },
+    { import = "plugins.formatter.conform" },
     -- Rust
     { import = "plugins.languages.rust.rust-vim" },
     -- HTML
