@@ -55,6 +55,8 @@ require("lazy").setup({
     { import = "plugins.languages.rust.rust-vim" },
     -- HTML
     { import = "plugins.languages.html.emmet-vim" },
+    -- Lean
+    { import = "plugins.languages.lean.lean" },
     -- Jupyter
     { import = "plugins.jupyter.jupytext" },
     -- Copilot
