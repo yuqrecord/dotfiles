@@ -20,7 +20,7 @@ return {
     opts = {
       -- See Configuration section for options
       debug = false, -- Set to true to enable debug logging
-      model = 'claude-sonnet-4.6',
+      model = 'auto',
       mappings = {
         complete = {
           insert = '',
