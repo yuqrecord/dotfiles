@@ -33,6 +33,11 @@ map("n", "<leader>a", "<cmd>AerialToggle!<CR>", {
   desc = "Toggle Aerial",
 })
 
+-- エラー表示
+map("n", "<leader>d", vim.diagnostic.open_float, {
+    desc = "Show diagnostics",
+})
+
 ---------------------------------------------------------------------------
 -- Normal / Visual / Operation モード共通
 ---------------------------------------------------------------------------
